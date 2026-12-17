@@ -1,6 +1,6 @@
-# CHRONOS — Historia de la Humanidad (1.0)
+# CHRONOS — Historia de la Humanidad (1.2)
 
-Curso de historia universal en español, 12 módulos, 16 lecciones, 48 preguntas y 62 hitos. HTML/CSS/JavaScript sin dependencias.
+Enciclopedia de historia universal en español: 12 módulos, 36 capítulos, 133 hitos y cuestionarios opcionales. HTML/CSS/JavaScript sin dependencias.
 
 ## Uso
 Sirve el directorio dist/ mediante HTTPS para instalar como PWA. Para desarrollo local: python3 -m http.server 8000 --directory dist; visita http://localhost:8000. En Android abre el sitio en Chrome, usa Instalar aplicación o Añadir a pantalla de inicio. Tras la primera carga completa y activación del service worker, las lecciones funcionan sin red. Los enlaces a fuentes externas requieren conexión. El audio depende de las voces del navegador/dispositivo.
